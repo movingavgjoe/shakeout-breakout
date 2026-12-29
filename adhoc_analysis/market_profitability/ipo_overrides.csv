@@ -1,0 +1,15 @@
+# Manual TTM figures for listed US companies that have no XBRL data yet
+# (typically IPOs that haven't filed their first 10-Q). The script uses a row
+# only when the SEC has no usable data for that ticker, so real filings take over
+# automatically once they appear. Amounts in USD.
+#
+# ANT (Anthropic): TTM to 2026-09-30 = 9M 2026 + FY 2025 - 9M 2025, from the amended S-1.
+#   Net income: -104.0B + -42.0B - (-25.1B) = -120.9B. About $94B of the 9M 2026 loss is a
+#   non-cash fair-value charge on convertible notes/SAFEs. The FY 2025 figure is rounded ("$42bn").
+#   Operating income: -1.3B + -8.06B - (-5.2B) = -4.16B.
+#   Sources (secondary coverage of the S-1, not the filing itself):
+#     https://tickersage.com/analysis/anthropic-nine-month-loss/
+#     https://thenextweb.com/news/anthropic-ipo-prospectus-42bn-loss-518bn-compute
+#     https://shattered.io/anthropic-s-1-operating-loss-narrows-1-3b-from-5-2b-2026/
+ticker,ttm_net_income,ttm_operating_income,period_end,source
+ANT,-120900000000,-4160000000,2026-09-30,Anthropic S-1/A via press coverage (approx.)
